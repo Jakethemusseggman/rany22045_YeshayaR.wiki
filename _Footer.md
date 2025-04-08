@@ -1,6 +1,8 @@
--Waikato to [Destination] = User input  
+-Waikato to [Destination] = $ User input  
 
--Only three places needed (Auckland, Wellington, Rotorua) 
+-[Destination] may also equal user input
+
+-Only three places needed (Auckland, Wellington, Rotorua...) 
 
 -Number of seats = User input 
 
