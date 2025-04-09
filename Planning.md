@@ -9,3 +9,4 @@ Accidentally deleted my last plan, but new plan is.
 -Destinations are Auckland, Wellington, Rotorua, maybe more.
 
 -Come up with prices of flights from Hamilton to destination.
+
