@@ -1,6 +1,6 @@
 PLANNING:
 
-Accidentally deleted my last plan, but new plan is.
+Accidentally delete last plan, but new plan is.
 
 -Randomly generated names, email address, ages.
 
@@ -8,5 +8,13 @@ Accidentally deleted my last plan, but new plan is.
 
 -Destinations are Auckland, Wellington, Rotorua, maybe more.
 
--Come up with prices of flights from Hamilton to destination.
+-Come up with prices of flights from Hamilton to destination or user will make them up.
+
+-"""Kia ora Waikato Air customer
+
+ Flights from Hamilton to _________ usually cost _____. However if 
+ you fly with us to _________ tomorrow on flight no. ______ you'll receive
+ a %__ discount. Don't miss, book now as there are only ___ seats left."""
+
+
 
