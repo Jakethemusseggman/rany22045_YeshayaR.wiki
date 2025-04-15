@@ -10,6 +10,8 @@ Accidentally delete last plan, but new plan is.
 
 -Come up with prices of flights from Hamilton to destination or user will make them up.
 
+-Prices must not go below ____ or exceed ____.
+
 -"""Kia ora Waikato Air customer
 
  Flights from Hamilton to _________ usually cost _____. However if 
