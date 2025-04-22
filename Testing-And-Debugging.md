@@ -7,3 +7,4 @@ TESTING AND DEBUGGING:
 -So, I created an input in which the prices must not exceed $500 or go below $400 but even if the price didn't exceed or go below it would still say 
  [Invalid Price], so that's kind of annoying.
  (https://github.com/user-attachments/assets/90c78d41-7a12-4db0-9abb-954d7408a32c)
+ 22/04/2025: Fixed it.
