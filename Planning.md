@@ -15,7 +15,7 @@ Accidentally delete last plan, but new plan is.
 -"""Kia ora Waikato Air customer
 
  Flights from Hamilton to _________ usually cost _____. However if 
- you fly with us to _________ tomorrow on flight no. ______ you'll receive
+ you fly with us to _________ tomorrow you'll receive
  a %__ discount. Don't miss, book now as there are only ___ seats left."""
 
 
