@@ -6,7 +6,7 @@ TESTING AND DEBUGGING:
 ![Image](https://github.com/user-attachments/assets/7dd00284-7c4d-4a76-98a8-1260a599be95)
 
 -So, I created an input in which the prices must not exceed $500 or go below $400 but even if the price didn't exceed or go below it would still say 
- [Invalid Price], so that's kind of annoying.
+ [Invalid Price], But it turns out that there was no need for an "=" after or before "<" or ">".
  
 ![Image](https://github.com/user-attachments/assets/90c78d41-7a12-4db0-9abb-954d7408a32c)
 
