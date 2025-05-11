@@ -11,6 +11,6 @@ TESTING AND DEBUGGING:
 ![Image](https://github.com/user-attachments/assets/90c78d41-7a12-4db0-9abb-954d7408a32c)
 
 
--I don't have too much to say about this one except it was kind of annoying, it just kept telling me to put ":" after a "Def()" so that's quite weird. 
+-I was supposed to put a ":" after a def function() thing or else it didn't know what I'd be trying to store in the function.
 
 ![Image](https://github.com/user-attachments/assets/fbb10fc9-1506-4cbb-92ff-51335619cf2d)
