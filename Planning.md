@@ -1,7 +1,5 @@
 PLANNING:
 
-Accidentally delete last plan, but new plan is.
-
 -Randomly generated names, email address, ages.
 
 -Remember to add prices of flights, flight numbers, and also how many seats taken in the airliner, and how many are left.
@@ -12,7 +10,7 @@ Accidentally delete last plan, but new plan is.
 
 -Prices must not go below ____ or exceed ____.
 
--"""Kia ora Waikato Air customer
+-"""Kia ora Waikato Air customer,
 
  Flights from Hamilton to _________ usually cost _____. However if 
  you fly with us to _________ tomorrow you'll receive
