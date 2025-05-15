@@ -11,8 +11,10 @@ Code Comment:
 "Price must not go below $230 or exceed $400"
 
 Code Error:
-if price <= bound_1 or price >= bound_2:
-   print("\n   [Invalid Price]")
+
+"if price <= bound_1 or price >= bound_2:"
+   
+   "print("\n   [Invalid Price]")"
 
 "=" was unnecessary after or before ">" or "<".
  
