@@ -13,8 +13,7 @@ Code Comment:
 Code Error:
 
 "if price <= bound_1 or price >= bound_2:"
-   
-   "print("\n   [Invalid Price]")"
+    print("\n   [Invalid Price]")
 
 "=" was unnecessary after or before ">" or "<".
  
