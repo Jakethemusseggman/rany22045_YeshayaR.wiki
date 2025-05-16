@@ -11,7 +11,6 @@ Code Error: "=" was unnecessary after or before ">" or "<".
  
 ![image](https://github.com/user-attachments/assets/548453a1-7951-4933-a75d-b8d5d2e336fd)
 
-
 Code Error: ":" was needed after "class_full()"
 
 ![Image](https://github.com/user-attachments/assets/fbb10fc9-1506-4cbb-92ff-51335619cf2d)
