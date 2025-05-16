@@ -16,6 +16,10 @@ Code Error: ":" was needed after "class_full()"
 
 ![Image](https://github.com/user-attachments/assets/fbb10fc9-1506-4cbb-92ff-51335619cf2d)
 
+Code Error: The program keeps repeating the discount_selector() function.
+
+![image](https://github.com/user-attachments/assets/4dcd4d22-3200-4b14-8e85-f765ef2dfcce)
+
 Code Error: Program would give this error when a string was input into "Assign Price: ".
 
 ![image](https://github.com/user-attachments/assets/fcf44d21-df7a-4be8-ac11-7b2c5ee0f3b6)
