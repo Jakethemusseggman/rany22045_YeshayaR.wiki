@@ -6,7 +6,7 @@ the program will present an [Invalid Price] message and trigger a re-entry. But,
 
 **Age Boundary Test**
 
-_The user will be asked to input the customers age, if the customer is under 5 years old the program shall display a [Rejected] message. If the customer is over 112 years old, the program will display a [Rejected] message also but, if the input age lies within both boundaries the program displays an [Accepted] Message_
+_The user will be asked to input the customers age, if the customer is under 5 years old the program shall display a [Rejected] message. If the customer is over 112 years old, the program will display a [Rejected] message also but, if the input age lies within both boundaries the program displays an [Accepted] message._
 
 **Unexpected Input Test**
 
